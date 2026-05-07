@@ -1,0 +1,20 @@
+{
+  "name": "cvnss40-spec",
+  "version": "0.1.0",
+  "description": "Formal technical specification for CVNSS4.0 as a Vietnamese codec and intermediate representation.",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "node --test",
+    "demo": "node examples/demo.js"
+  },
+  "keywords": [
+    "cvnss40",
+    "vietnamese",
+    "specification",
+    "grammar",
+    "canonical",
+    "conformance"
+  ],
+  "author": "CVNSS technical scaffold contributors",
+  "license": "MIT"
+}
